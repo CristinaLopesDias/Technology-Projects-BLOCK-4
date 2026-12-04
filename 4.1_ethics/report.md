@@ -1,6 +1,8 @@
 # Group Report — Industry Case Analysis
 
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
+> <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b39a7d72-08bc-49a3-935f-c6929294abd9" />
+
 
 ## 0) Group & Roles
 - Group members: `Name A`, `Name B`, `Name C`Elaine Cristina, Ali Habibi
