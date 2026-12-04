@@ -9,7 +9,7 @@
 - Roles (first half → second half):  
   - Research Lead: `Name` → `Ali`  
   - Discussion Lead: `Name` → `Cristina`  
-  - Scribe & Synthesiser: `Ali` → `Cristina`
+  - Scribe & Synthesiser: `Nancy`
 
 ## 1) Case Summary (≤150 words)
 - **Case title:** `CASE-01`
