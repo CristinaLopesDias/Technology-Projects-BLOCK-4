@@ -67,7 +67,7 @@ In the long term, improving the system could increase workplace diversity, equal
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1 —** R1 — Indirect discrimination: Temporarily suspend the AI screening system to prevent further unfair recruitment decisions.
+R1 — Indirect discrimination: Temporarily suspend the AI screening system to prevent further unfair recruitment decisions.
 R2 — Biased training data: Retrain the model using diverse and representative data to reduce historical bias.
 R3 — Lack of human oversight: Introduce manual review of AI decisions to ensure candidates are assessed fairly.
 R4 — Lack of transparency: Explain the recruitment process to applicants and provide an appeal mechanism.
@@ -82,7 +82,178 @@ R6 — Unfair rejection: Review previously rejected applications to provide affe
 - What worked in collaboration and where you’d improve.Example — adapt this to reflect what your group actually did.
 Our team worked collaboratively to identify the legal, ethical and social issues associated with AI recruitment. Sharing responsibilities helped us consider different perspectives and develop appropriate recommendations. We learned that AI can improve business efficiency but may also reproduce historical discrimination. In future group activities, we could improve our time management, communication and research by using more academic sources and allocating responsibilities more clearly
 
+
+1) Case 2 - Summary (≤150 words)
+Case title: CASE-02
+
+
+One-sentence summary: 
+Key context & facts (bullet points):
+
+
+3) Stakeholders
+List primary and secondary stakeholders and their interests.
+
+Primary: 
+Secondary: 
+
+3) Issues Identified
+Legal (e.g., data protection, discrimination, safety, IP): 
+
+Ethical (e.g., fairness, autonomy, accountability, transparency): 
+
+Social (e.g., societal impact, accessibility, digital divide, public trust): 
+
+4) Evidence from Sources
+Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
+
+Laws/Regulation: 
+
+Professional codes (ACM/IEEE): 
+
+
+
+5) Analysis & Trade-offs
+Address:
+
+
+
+What ethical tensions remain after legal compliance?
+Short- and long-term social consequences?
+Your analysis (8–12 bullet points):
+
+
+6) Recommendation (4–6 bullets)
+7) 
+Each bullet should name the issue and the action, with brief justification.
+
+R1 — R1 
+R2 — 
+R3 — 
+R4 — Lack of transparency: 
+R5 — Legal compliance: 
+R6 — Unfair rejection: 
+
+7) Implementation Notes (optional, ≤120 words)
+
+
+8) Team Reflection (≤120 words)
+What worked in collaboration and where you’d improve.Example — 
+
+
 ---
+1) Case 3 - Summary (≤150 words)
+Case title: CASE-03
+
+
+One-sentence summary: 
+Key context & facts (bullet points):
+
+
+3) Stakeholders
+List primary and secondary stakeholders and their interests.
+
+Primary: 
+Secondary: 
+
+3) Issues Identified
+Legal (e.g., data protection, discrimination, safety, IP): 
+
+Ethical (e.g., fairness, autonomy, accountability, transparency): 
+
+Social (e.g., societal impact, accessibility, digital divide, public trust): 
+
+4) Evidence from Sources
+Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
+
+Laws/Regulation: 
+
+Professional codes (ACM/IEEE): 
+
+
+
+5) Analysis & Trade-offs
+Address:
+
+
+
+What ethical tensions remain after legal compliance?
+Short- and long-term social consequences?
+Your analysis (8–12 bullet points):
+
+
+6) Recommendation (4–6 bullets)
+7) 
+Each bullet should name the issue and the action, with brief justification.
+
+R1 — R1 
+R2 — 
+R3 — 
+R4 — Lack of transparency: 
+R5 — Legal compliance: 
+R6 — Unfair rejection: 
+
+7) Implementation Notes (optional, ≤120 words)
+
+
+8) Team Reflection (≤120 words)
+What worked in collaboration and where you’d improve.Example — 
 
 ### References
 
+1) Case 4 - Summary (≤150 words)
+Case title: CASE-04
+
+
+One-sentence summary: 
+Key context & facts (bullet points):
+
+
+3) Stakeholders
+List primary and secondary stakeholders and their interests.
+
+Primary: 
+Secondary: 
+
+3) Issues Identified
+Legal (e.g., data protection, discrimination, safety, IP): 
+
+Ethical (e.g., fairness, autonomy, accountability, transparency): 
+
+Social (e.g., societal impact, accessibility, digital divide, public trust): 
+
+4) Evidence from Sources
+Add brief notes + links. Prefer reputable sources (laws/regulations, ACM/IEEE codes, regulators, case law, academic articles, credible news).
+
+Laws/Regulation: 
+
+Professional codes (ACM/IEEE): 
+
+
+
+5) Analysis & Trade-offs
+Address:
+
+
+
+What ethical tensions remain after legal compliance?
+Short- and long-term social consequences?
+Your analysis (8–12 bullet points):
+
+
+6) Recommendation (4–6 bullets)
+7) 
+Each bullet should name the issue and the action, with brief justification.
+
+R1 — R1 
+R2 — 
+R3 — 
+R4 — Lack of transparency: 
+R5 — Legal compliance: 
+R6 — Unfair rejection: 
+
+7) Implementation Notes (optional, ≤120 words)
+
+
+8) Team Reflection (≤120 words)
+What worked in collaboration and where you’d improve.Example — 
