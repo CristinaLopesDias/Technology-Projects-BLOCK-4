@@ -43,11 +43,17 @@ First, choose:
 ### 3.3 Water awareness (3–5 sentences)
 *If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
 
+
 ---
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
+- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*
+
+-GOOGLE SHOULD USE MORE MARKET-BASED FIGURES. THIS WOULD ALLOW CUSTOMERS AND ENGINEERS IDENTIFY THE CLEANEST REGIONS AND OPERATINGS PERIODS IN WATER-STRESSED AREAS. MAKE THE ALGORITHMS LIGHTER, FASTER, AND SIMPLER, TO WASTE LESS ELETRICITY., SCHEDULING THEIR TRAINING IN THE CALMER HOURS, IF THEY ARE IN THE SUMMER SHOULD RUN THE PROGRAMS IN THE LATER HOURS AFTER THE RUSH TIME, IF THEY ARE IN THE WINTER RUN THE PROGRAMS DURING THE DAY.
+- 
 - **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
+
+-YOU TUBE  NEED TO BE AWARE ABOUT THE WATER WASTE, SCHEDULKING FOR NON-URGENT BACKGROUND COMPUTING, VIDEO ENCODING, ANALYTICS AND RECOMEMENDATION-MODEL TRAINING. THEY CAN RUN THE PROGRAMS WHEN THE TEMPERATURE IS LOWER AND THE ELETRICITY IS CLEANER, YOU TUBE SHOULD ALSO PUBLISH PLATFORM-SPECIFIC ELETRICITY, CARBON AND WATER ESTIMATES.
 
 ---
 
@@ -55,7 +61,26 @@ First, choose:
 *List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
 1. *Organisation/Report title (Year).* [Link](https://example.org)  
 2. *Provider tool or dashboard doc.* [Link](https://example.org)
+1. Google (2026). Environmental Report – FY2025. Official report covering energy consumption, Scope 1, 2 and 3 emissions, carbon-free energy, data-centre efficiency and water consumption.
+Read the 2026 Environmental Report (PDF)
 
+2. Google Sustainability (2026). 2026 Environmental Report – Key Findings.
+Google Sustainability
+
+3. Google Cloud. Carbon Footprint. Documentation explaining location-based and market-based emissions reporting and regional cloud emissions.
+Google Cloud Carbon Footprint
+
+4. International Energy Agency (2025). Energy and AI – Executive Summary. Analysis of data-centre electricity consumption and the geographical concentration of electricity demand.
+IEA – Energy and AI
+
+5. BEREC (2026). External Study on Data Centres. Analysis of data-centre cooling technologies, WUE and water-stress considerations.
+BEREC – Data Centres Study (PDF)
+
+6. Ofcom (2022). Carbon Emissions of Streaming and Digital Terrestrial Television. Analysis of the environmental impacts of video streaming, network infrastructure and viewing devices.
+Ofcom – Streaming Carbon Emissions (PDF)
+
+7. Google Research / IEEE (2023). Carbon-Aware Computing for Datacenters. Research explaining how flexible computing workloads can be shifted to periods with cleaner electricity.
+IEEE – Carbon-Aware Computing for Datacenters
 > **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
 
 ---
@@ -64,7 +89,15 @@ First, choose:
 - **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
 - **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
 - **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
-
+Term	Meaning
+LB	Location-based emissions calculated using the local electricity grid mix.
+MB	Market-based emissions accounting for contractual electricity purchases.
+WUE	Water Usage Effectiveness: water consumed per unit of IT energy.
+Scope 1	Direct emissions from sources owned or controlled by a company.
+Scope 2	Indirect emissions from purchased electricity, heating and cooling.
+Scope 3	Other indirect emissions across the company's value chain.
+PUE	Power Usage Effectiveness: total facility energy divided by IT equipment energy.
+CFE	Carbon-free energy, including qualifying renewable and other carbon-free sources.
 ---
 
 ### Formatting hints (delete after drafting)
